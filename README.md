@@ -151,11 +151,7 @@ No paid service and no API key is used.
 
 An optional AI explanation layer, Urdu, more test cases from real-world phrasing, and verification of each step with official sources.
 
-## 19. License
-
-**[EDIT: add a LICENSE file, for example MIT, then keep this line; otherwise delete this section.]**
-
-## 20. Demo and Pitch Materials
+## 19. Demo and Pitch Materials
 
 - **Public repository:** https://github.com/Ansarisafa/pehla-ghanta
 - **Demo video (YouTube, max 3 min):** [ADD LINK]
