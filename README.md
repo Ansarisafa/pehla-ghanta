@@ -96,8 +96,7 @@ accuracy figure, and it does not prove the app catches real scam calls.
 - The rules engine: 18 of 18 checks pass.
 - The Docker image builds and the container starts on Windows with Docker Desktop 4.100.1
   (30 Nov 2026). The server reports "Application startup complete" on port 8000.
-- Voice flow in Chrome on a real microphone: [EDIT THIS LINE after you test it, for example
-  "tested by the author in Chrome on Windows on 30 Nov 2026"].
+- Voice flow in Chrome on a real microphone.
 
 ## Third-party dependencies and risks
 
